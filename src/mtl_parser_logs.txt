@@ -1,0 +1,342 @@
+[2025-09-22 14:47:22] Log file opened successfully
+[2025-09-22 14:47:22] Parsing MTL file with 7 lines
+[2025-09-22 14:47:22] New material (newmtl) defined: object_0
+[2025-09-22 14:47:22] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 14:47:22] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 14:47:22] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 14:47:22] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 14:47:22] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 14:47:22] Parsing mtl completed. Time: 0.000133 seconds.
+[2025-09-22 18:30:32] Log file opened successfully
+[2025-09-22 18:30:32] Parsing MTL file with 31 lines
+[2025-09-22 18:30:32] New material (newmtl) defined: red_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 18:30:32] New material (newmtl) defined: blue_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 18:30:32] New material (newmtl) defined: green_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 18:30:32] New material (newmtl) defined: yellow_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 18:30:32] New material (newmtl) defined: cyan_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 18:30:32] New material (newmtl) defined: magenta_material
+[2025-09-22 18:30:32] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 18:30:32] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:30:32] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 18:30:32] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 18:30:32] Parsing mtl completed. Time: 0.001286 seconds.
+[2025-09-22 18:34:22] Log file opened successfully
+[2025-09-22 18:34:22] Parsing MTL file with 31 lines
+[2025-09-22 18:34:22] New material (newmtl) defined: red_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 18:34:22] New material (newmtl) defined: blue_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 18:34:22] New material (newmtl) defined: green_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 18:34:22] New material (newmtl) defined: yellow_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 18:34:22] New material (newmtl) defined: cyan_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 18:34:22] New material (newmtl) defined: magenta_material
+[2025-09-22 18:34:22] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 18:34:22] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:34:22] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 18:34:22] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 18:34:22] Parsing mtl completed. Time: 0.001094 seconds.
+[2025-09-22 18:40:16] Log file opened successfully
+[2025-09-22 18:40:16] Parsing MTL file with 31 lines
+[2025-09-22 18:40:16] New material (newmtl) defined: red_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 18:40:16] New material (newmtl) defined: blue_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 18:40:16] New material (newmtl) defined: green_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 18:40:16] New material (newmtl) defined: yellow_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 18:40:16] New material (newmtl) defined: cyan_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 18:40:16] New material (newmtl) defined: magenta_material
+[2025-09-22 18:40:16] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 18:40:16] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:40:16] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 18:40:16] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 18:40:16] Parsing mtl completed. Time: 0.001052 seconds.
+[2025-09-22 18:42:43] Log file opened successfully
+[2025-09-22 18:42:43] Parsing MTL file with 31 lines
+[2025-09-22 18:42:43] New material (newmtl) defined: red_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 18:42:43] New material (newmtl) defined: blue_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 18:42:43] New material (newmtl) defined: green_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 18:42:43] New material (newmtl) defined: yellow_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 18:42:43] New material (newmtl) defined: cyan_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 18:42:43] New material (newmtl) defined: magenta_material
+[2025-09-22 18:42:43] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 18:42:43] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:42:43] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 18:42:43] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 18:42:43] Parsing mtl completed. Time: 0.002008 seconds.
+[2025-09-22 18:50:17] Log file opened successfully
+[2025-09-22 18:50:17] Parsing MTL file with 7 lines
+[2025-09-22 18:50:17] New material (newmtl) defined: object_0
+[2025-09-22 18:50:17] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 18:50:17] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 18:50:17] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 18:50:17] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 18:50:17] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 18:50:17] Parsing mtl completed. Time: 0.000563 seconds.
+[2025-09-22 18:56:05] Log file opened successfully
+[2025-09-22 18:56:05] Parsing MTL file with 31 lines
+[2025-09-22 18:56:05] New material (newmtl) defined: red_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 18:56:05] New material (newmtl) defined: blue_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 18:56:05] New material (newmtl) defined: green_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 18:56:05] New material (newmtl) defined: yellow_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 18:56:05] New material (newmtl) defined: cyan_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 18:56:05] New material (newmtl) defined: magenta_material
+[2025-09-22 18:56:05] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 18:56:05] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 18:56:05] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 18:56:05] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 18:56:05] Parsing mtl completed. Time: 0.001070 seconds.
+[2025-09-22 18:58:12] Log file opened successfully
+[2025-09-22 18:58:12] Parsing MTL file with 7 lines
+[2025-09-22 18:58:12] New material (newmtl) defined: object_0
+[2025-09-22 18:58:12] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 18:58:12] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 18:58:12] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 18:58:12] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 18:58:12] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 18:58:12] Parsing mtl completed. Time: 0.000343 seconds.
+[2025-09-22 19:04:27] Log file opened successfully
+[2025-09-22 19:04:27] Parsing MTL file with 7 lines
+[2025-09-22 19:04:27] New material (newmtl) defined: object_0
+[2025-09-22 19:04:27] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:04:27] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:04:27] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:04:27] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:04:27] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:04:27] Parsing mtl completed. Time: 0.000336 seconds.
+[2025-09-22 19:04:57] Log file opened successfully
+[2025-09-22 19:04:57] Parsing MTL file with 7 lines
+[2025-09-22 19:04:57] New material (newmtl) defined: object_0
+[2025-09-22 19:04:57] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:04:57] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:04:57] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:04:57] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:04:57] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:04:57] Parsing mtl completed. Time: 0.000345 seconds.
+[2025-09-22 19:16:35] Log file opened successfully
+[2025-09-22 19:16:35] Parsing MTL file with 31 lines
+[2025-09-22 19:16:35] New material (newmtl) defined: red_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 19:16:35] New material (newmtl) defined: blue_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 19:16:35] New material (newmtl) defined: green_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 19:16:35] New material (newmtl) defined: yellow_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 19:16:35] New material (newmtl) defined: cyan_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 19:16:35] New material (newmtl) defined: magenta_material
+[2025-09-22 19:16:35] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 19:16:35] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:16:35] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 19:16:35] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 19:16:35] Parsing mtl completed. Time: 0.001337 seconds.
+[2025-09-22 19:19:31] Log file opened successfully
+[2025-09-22 19:19:31] Parsing MTL file with 7 lines
+[2025-09-22 19:19:31] New material (newmtl) defined: object_0
+[2025-09-22 19:19:31] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:19:31] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:19:31] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:19:31] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:19:31] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:19:31] Parsing mtl completed. Time: 0.000490 seconds.
+[2025-09-22 19:21:01] Log file opened successfully
+[2025-09-22 19:21:01] Parsing MTL file with 7 lines
+[2025-09-22 19:21:01] New material (newmtl) defined: object_0
+[2025-09-22 19:21:01] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:21:01] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:21:01] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:21:01] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:21:01] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:21:01] Parsing mtl completed. Time: 0.000400 seconds.
+[2025-09-22 19:21:41] Log file opened successfully
+[2025-09-22 19:21:41] Parsing MTL file with 7 lines
+[2025-09-22 19:21:41] New material (newmtl) defined: object_0
+[2025-09-22 19:21:41] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:21:41] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:21:41] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:21:41] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:21:41] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:21:41] Parsing mtl completed. Time: 0.000350 seconds.
+[2025-09-22 19:31:50] Log file opened successfully
+[2025-09-22 19:31:50] Parsing MTL file with 7 lines
+[2025-09-22 19:31:50] New material (newmtl) defined: object_0
+[2025-09-22 19:31:50] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:31:50] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:31:50] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:31:50] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:31:50] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:31:50] Parsing mtl completed. Time: 0.000314 seconds.
+[2025-09-22 19:33:42] Log file opened successfully
+[2025-09-22 19:33:42] Parsing MTL file with 7 lines
+[2025-09-22 19:33:42] New material (newmtl) defined: object_0
+[2025-09-22 19:33:42] Set diffuse color (Kd) for object_0 to: 0.698039 0.698039 0.698039
+[2025-09-22 19:33:42] Set specular color (Ks) for object_0 to: 0.000000 0.000000 0.000000
+[2025-09-22 19:33:42] Set shininess (Ns) for: object_0 to: 9.849160
+[2025-09-22 19:33:42] Set texture map (map_Kd) for: object_0 to: RGB_bc33a495f70f413f8d15e99928fd1a5d_Scifi_Tunnel_Texture.png
+[2025-09-22 19:33:42] MTL parsing completed. Materials loaded: object_0
+[2025-09-22 19:33:42] Parsing mtl completed. Time: 0.000347 seconds.
+[2025-09-22 19:35:46] Log file opened successfully
+[2025-09-22 19:35:46] Parsing MTL file with 31 lines
+[2025-09-22 19:35:46] New material (newmtl) defined: red_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 19:35:46] New material (newmtl) defined: blue_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 19:35:46] New material (newmtl) defined: green_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 19:35:46] New material (newmtl) defined: yellow_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 19:35:46] New material (newmtl) defined: cyan_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 19:35:46] New material (newmtl) defined: magenta_material
+[2025-09-22 19:35:46] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 19:35:46] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:35:46] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 19:35:46] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 19:35:46] Parsing mtl completed. Time: 0.001153 seconds.
+[2025-09-22 19:53:02] Log file opened successfully
+[2025-09-22 19:53:02] Parsing MTL file with 31 lines
+[2025-09-22 19:53:02] New material (newmtl) defined: red_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 19:53:02] New material (newmtl) defined: blue_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 19:53:02] New material (newmtl) defined: green_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 19:53:02] New material (newmtl) defined: yellow_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 19:53:02] New material (newmtl) defined: cyan_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 19:53:02] New material (newmtl) defined: magenta_material
+[2025-09-22 19:53:02] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 19:53:02] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 19:53:02] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 19:53:02] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 19:53:02] Parsing mtl completed. Time: 0.001142 seconds.
+[2025-09-22 20:01:49] Log file opened successfully
+[2025-09-22 20:01:49] Parsing MTL file with 31 lines
+[2025-09-22 20:01:49] New material (newmtl) defined: red_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for red_material to: 1.000000 0.000000 0.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for red_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: red_material to: 96.000000
+[2025-09-22 20:01:49] New material (newmtl) defined: blue_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for blue_material to: 0.000000 0.000000 1.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for blue_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: blue_material to: 96.000000
+[2025-09-22 20:01:49] New material (newmtl) defined: green_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for green_material to: 0.000000 1.000000 0.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for green_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: green_material to: 96.000000
+[2025-09-22 20:01:49] New material (newmtl) defined: yellow_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for yellow_material to: 1.000000 1.000000 0.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for yellow_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: yellow_material to: 96.000000
+[2025-09-22 20:01:49] New material (newmtl) defined: cyan_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for cyan_material to: 0.000000 1.000000 1.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for cyan_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: cyan_material to: 96.000000
+[2025-09-22 20:01:49] New material (newmtl) defined: magenta_material
+[2025-09-22 20:01:49] Set diffuse color (Kd) for magenta_material to: 1.000000 0.000000 1.000000
+[2025-09-22 20:01:49] Set specular color (Ks) for magenta_material to: 0.200000 0.200000 0.200000
+[2025-09-22 20:01:49] Set shininess (Ns) for: magenta_material to: 96.000000
+[2025-09-22 20:01:49] MTL parsing completed. Materials loaded: blue_material, cyan_material, green_material, magenta_material, red_material, yellow_material
+[2025-09-22 20:01:49] Parsing mtl completed. Time: 0.001182 seconds.

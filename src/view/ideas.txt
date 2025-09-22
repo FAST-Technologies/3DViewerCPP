@@ -1,0 +1,238 @@
+  // === Альтернативный подход - глобальные шорткаты для трансформаций ===
+  // АЛЬТЕРНАТИВНЫЕ ВАРИАНТЫ
+  // QShortcut* moveXLeftShortcut = new QShortcut(QKeySequence("A"), this);
+  // connect(moveXLeftShortcut, &QShortcut::activated, this, [this, moveStep]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, -moveStep);
+  // });
+
+  // Вместо [this] используйте [this, moveStep, rotateStep, scaleStep]
+  // Или [=] для захвата всех переменных по значению (но тогда нужно добавить this явно)
+  // connect(moveXLeftShortcut, &QShortcut::activated, this, [=]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, -moveStep);
+  // });
+
+  // QShortcut* moveLeftShortcut = new QShortcut(QKeySequence("Ctrl+Left"), this);
+  // connect(moveLeftShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, -0.5f);
+  // });
+  
+  // QShortcut* moveRightShortcut = new QShortcut(QKeySequence("Ctrl+Right"), this);
+  // connect(moveRightShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, 0.5f);
+  // });
+  
+  // QShortcut* moveUpShortcut = new QShortcut(QKeySequence("Ctrl+Up"), this);
+  // connect(moveUpShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Y, 0.5f);
+  // });
+  
+  // QShortcut* moveDownShortcut = new QShortcut(QKeySequence("Ctrl+Down"), this);
+  // connect(moveDownShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Y, -0.5f);
+  // });
+
+
+  // QShortcut* moveXLeftShortcut = new QShortcut(QKeySequence("X+L"), this);
+  // connect(moveXLeftShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, -DEFAULT_MOVE_STEP);
+  // });
+  
+  // QShortcut* moveXRightShortcut = new QShortcut(QKeySequence("X+R"), this);
+  // connect(moveXRightShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_X, DEFAULT_MOVE_STEP);
+  // });
+  
+  // QShortcut* moveYRightShortcut = new QShortcut(QKeySequence("Y+R"), this);
+  // connect(moveYRightShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Y, DEFAULT_MOVE_STEP);
+  // });
+  
+  // QShortcut* moveYLeftShortcut = new QShortcut(QKeySequence("Y+L"), this);
+  // connect(moveYLeftShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Y, -DEFAULT_MOVE_STEP);
+  // });
+
+  // QShortcut* moveZUpShortcut = new QShortcut(QKeySequence("Z+R"), this);
+  // connect(moveZUpShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Z, DEFAULT_MOVE_STEP);
+  // });
+  
+  // QShortcut* moveZDownShortcut = new QShortcut(QKeySequence("Z+L"), this);
+  // connect(moveZDownShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::MoveModel_Z, -DEFAULT_MOVE_STEP);
+  // });
+
+  // QShortcut* rotateXLeftShortcut = new QShortcut(QKeySequence("X+D"), this);
+  // connect(rotateXLeftShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_X, -DEFAULT_ROTATE_STEP);
+  // });
+  
+  // QShortcut* rotateXRightShortcut = new QShortcut(QKeySequence("X+U"), this);
+  // connect(rotateXRightShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_X, DEFAULT_ROTATE_STEP);
+  // });
+
+  // QShortcut* rotateYLeftShortcut = new QShortcut(QKeySequence("Y+D"), this);
+  // connect(rotateYLeftShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_Y, -DEFAULT_ROTATE_STEP);
+  // });
+  
+  // QShortcut* rotateYRightShortcut = new QShortcut(QKeySequence("Y+U"), this);
+  // connect(rotateYRightShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_Y, DEFAULT_ROTATE_STEP);
+  // });
+
+  // QShortcut* rotateZUpShortcut = new QShortcut(QKeySequence("Z+U"), this);
+  // connect(rotateZUpShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_Z, -DEFAULT_ROTATE_STEP);
+  // });
+
+  // QShortcut* rotateZDownShortcut = new QShortcut(QKeySequence("Z+D"), this);
+  // connect(rotateZDownShortcut, &QShortcut::activated, this, [this]() {
+  //     emit transformRequested(UserAction_t::RotateModel_Z, DEFAULT_ROTATE_STEP);
+  // });
+
+  // QShortcut* lightPosXUpShortcut = new QShortcut(QKeySequence("X+W"), this);
+  // connect(lightPosXUpShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setX(static_cast<float>(DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+  // QShortcut* lightPosXDownShortcut = new QShortcut(QKeySequence("X+S"), this);
+  // connect(lightPosXDownShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setX(static_cast<float>(-DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+  // QShortcut* lightPosYUpShortcut = new QShortcut(QKeySequence("Y+W"), this);
+  // connect(lightPosYUpShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setY(static_cast<float>(DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+  // QShortcut* lightPosYDownShortcut = new QShortcut(QKeySequence("Y+S"), this);
+  // connect(lightPosYDownShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setY(static_cast<float>(-DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+  // QShortcut* lightPosZUpShortcut = new QShortcut(QKeySequence("Z+W"), this);
+  // connect(lightPosZUpShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setZ(static_cast<float>(DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+  // QShortcut* lightPosZDownShortcut = new QShortcut(QKeySequence("Z+S"), this);
+  // connect(lightPosZDownShortcut, &QShortcut::activated, this, [this]() {
+  //     Light& light = glWidget->getLightingSystem().getMainLight();
+  //     light.position.setZ(static_cast<float>(-DEFAULT_LIGHT_STEP));
+  //     glWidget->update();
+  // });
+
+
+void View::showKeyboardHelp() {
+  KeyboardHelpDialog dialog(this);
+  dialog.exec();
+  QString helpText =
+      "=== Горячие клавиши 3D Viewer ===\n\n"
+
+      "=== Управление файлами ===\n"
+      "Ctrl+O - Открыть OBJ файл\n"
+      "Ctrl+Q / Esc - Выход\n\n"
+
+      "=== Виды камеры ===\n"
+      "1 - Спереди\n"
+      "2 - Сзади\n"
+      "3 - Слева\n"
+      "4 - Справа\n"
+      "5 - Сверху\n"
+      "6 - Снизу\n"
+      "R - Сброс камеры\n\n"
+
+      "=== Режимы отображения ===\n"
+      "Ctrl+W - Переключить wireframe/solid\n"
+      "P - Переключить тип проекции (центральная/параллельная)\n"
+      "Ctrl+V - Переключить отображение вершин (нет/круг/квадрат)\n"
+      "T - Переключить тип линий (сплошные/пунктир/штрихпунктир)\n"
+      "A - Показать/скрыть оси координат\n\n"
+      "F11/Ctrl+F - Полноэкранный режим\n\n"
+
+      "=== Освещение и материалы ===\n"
+      "Ctrl+L - Включить/выключить освещение\n"
+      "Shift+L - Переключить тип света (направленный/точечный/прожектор)\n"
+      "Ctrl+N - Показать/скрыть нормали\n"
+      "Shift+N - Включить/выключить сглаживание нормалей\n"
+      "Ctrl+T - Переключить двусторонний рендеринг\n"
+      "H+Left - Уменьшение величины блеска\n"
+      "H+Right - Увеличение величины блеска\n"
+      "N+Left - Уменьшение длины нормали\n"
+      "N+Right - Увеличение длины нормали\n"
+      "Alt+A - Цвет окружающего света\n"
+      "Alt+D - Цвет диффузного света\n"
+      "Alt+S - Цвет бликов света\n"
+      "Ctrl+A - Цвет окружающего материала\n"
+      "Ctrl+D - Цвет диффузного материала\n"
+      "Ctrl+S - Цвет бликов материала\n"
+      "Ctrl+E - Цвет свечения материала\n\n"
+
+      "=== Размеры элементов ===\n"
+      "E, затем Right/Left/L/R - Увеличить/уменьшить толщину рёбер\n"
+      "V, затем Right/Left/L/R - Увеличить/уменьшить размер вершин\n\n"
+
+      "=== Скорость анимации (в 3D-окне) ===\n"
+      "↑/↓ - Изменить скорость вращения\n"
+      "Пробел - Пауза/воспроизведение\n\n"
+
+      "=== Трансформации ===\n"
+      "X, затем:\n"
+      "  L/R - Переместить влево/вправо по оси X\n"
+      "  U/D - Повернуть вверх/вниз по оси X\n"
+      "  W/S - Переместить свет вперед/назад по оси X\n\n"
+
+      "Y, затем:\n"
+      "  L/R - Переместить вниз/вверх по оси Y\n"
+      "  U/D - Повернуть вниз/вверх по оси Y\n"
+      "  W/S - Переместить свет вниз/вверх по оси Y\n\n"
+
+      "Z, затем:\n"
+      "  L/R - Переместить назад/вперед по оси Z\n"
+      "  U/D - Повернуть вниз/вверх по оси Z\n"
+      "  W/S - Переместить свет назад/вперед по оси Z\n\n"
+
+      "=== Масштабирование ===\n"
+      "+ - Увеличить масштаб\n"
+      "- - Уменьшить масштаб\n"
+      "0 - Сброс масштаба\n\n"
+
+      "=== История ===\n"
+      "Ctrl+Z - Отмена\n"
+      "Ctrl+Y - Повтор\n\n"
+
+      "=== Экспорт ===\n"
+      "Ctrl+P - Сохранить PNG\n"
+      "Ctrl+M - Сохранить JPEG\n"
+      "Ctrl+J - Сохранить JPG\n"
+      "Ctrl+B - Сохранить BMP\n"
+      "Ctrl+G - Записать GIF\n\n"
+
+      "=== Интерфейс ===\n"
+      "Ctrl+H - Показать эту справку\n"
+      "F+Shift - Переключить фокус на 3D-окно\n"
+      "A - Переключить оси (альтернатива X)\n\n"
+
+      "Примечание: Для управления скоростью анимации кликните на 3D-окно.";
+
+  QMessageBox msgBox(this);
+  msgBox.setWindowTitle("Справка по горячим клавишам");
+  msgBox.setText(helpText);
+  msgBox.setTextFormat(Qt::PlainText);
+  msgBox.exec();
+  //     QMessageBox::information(this, "Справка по горячим клавишам",
+  //     helpText);
+}
+  
