@@ -106,6 +106,9 @@ KeyboardHelpDialog::KeyboardHelpDialog(QWidget* parent) : QDialog(parent) {
   lightingText->setReadOnly(true);
   lightingText->setFont(font);
   lightingText->setText(
+      "Alt+B - Изменение цвета фона\n"
+      "Alt+E - Изменение цвета рёбер\n"
+      "Alt+V - Изменение цвета вершин\n"
       "Ctrl+L - Включить/выключить освещение\n"
       "Shift+L - Переключить тип света (направленный/точечный/прожектор)\n"
       "Ctrl+N - Показать/скрыть нормали\n"

@@ -173,7 +173,7 @@ void GLWidget::takeJpeg(const QString& format) {
       absolute_path + "/snapshot_" + timestamp + "." + format.toLower();
 
   QImage screenshot = this->grabFramebuffer();
-  QThreadPool::globalInstance()->start([screenshot, filePath,
+  QThreadPool::globalInstance()->start([this, screenshot, filePath,
                                         fmt = format.toUpper()]() {
     const bool success = screenshot.save(filePath, fmt.toUtf8().constData());
     if (!success) {
@@ -181,6 +181,10 @@ void GLWidget::takeJpeg(const QString& format) {
     } else {
       qDebug() << fmt << "saved in:" << filePath;
     }
+    const QString message =
+                success ? QString("Файл с расширением %1 сохранён в: %2").arg(fmt).arg(filePath)
+                        : QString("Ошибка сохранения %1 в: %2").arg(fmt).arg(filePath);
+    emit saveStatus(message);
   });
 }
 
